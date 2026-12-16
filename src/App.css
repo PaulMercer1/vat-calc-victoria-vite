@@ -4,7 +4,7 @@
 }
 
 .colour-border{
-  border: 3px solid magenta;
+  border: 3px solid blueviolet;
   padding: 10px;
 }
 
@@ -13,6 +13,6 @@
 }
 
 body {
-  background-color: lightpink;
+  background-color: darkgrey;
   font-family: Verdana, Geneva,  sans-serif;
 }
